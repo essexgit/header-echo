@@ -50,7 +50,7 @@ Done when every header above is labelled trustworthy, fakeable or appended, and 
 
 ## 4. Clean up
 
-Delete the echo's whole project on the host. Then check that `curl -s <echo-url>` no longer returns the JSON.
+Delete the echo's whole project on the host. On Railway, the delete waits like any other change until the user presses **Deploy**. Then check that `curl -s <echo-url>` no longer returns the JSON.
 
 ## Reporting
 
